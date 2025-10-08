@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #f9fafb;
+  font-family: system-ui, sans-serif;
+}
+
+
+/* Import st-page-flip CSS (adjust theme as needed: simple.css, theme-white.css, etc.) */
+/*@import 'st-page-flip/dist/css/simple.css';*/
+
+/* Custom magazine styles */
+.page-cover {
+  background-image: linear-gradient(to bottom right, #6d28d9, #312e81);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Lora', serif;
+}
+
+.page-content {
+  background-color: #fff;
+  padding: 1.5rem;
+  overflow: auto;
+  height: 100%;
+}
+
+.page-header {
+  font-size: 1.875rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #3730a3;
+}
+
+.page-text {
+  max-width: none;
+  /* Add additional prose styles as needed */
+}
+
+.page-footer {
+  text-align: center;
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-top: 1rem;
+}
+
+.page-header {
+  font-size: 1.875rem; /* text-3xl */
+  font-weight: bold;   /* font-bold */
+  margin-bottom: 1rem; /* mb-4 */
+  color: #3730a3;      /* text-indigo-800 */
+  font-family: 'Playfair Display', serif;
+}
+
+.page-text {
+  max-width: none;     /* max-w-none */
+  /* Add additional prose styles as needed */
+}
+
+.page-footer {
+  text-align: center;  /* text-center */
+  font-size: 0.875rem; /* text-sm */
+  color: #6b7280;      /* text-gray-500 */
+  margin-top: 1rem;    /* mt-4 */
+}
